@@ -40,6 +40,7 @@ Maintained by the community:
 
 * [rust-spiffe](https://github.com/maxlambrecht/rust-spiffe) - SPIFFE SDK for Rust
 * [py-spiffe](https://github.com/HewlettPackard/py-spiffe) - SPIFFE SDK for Python
+* [jeengbe/spiffe](https://github.com/jeengbe/ts-packages/tree/master/packages/spiffe#readme) - SPIFFE SDK for TypeScript
 
 ## SPIRE Integrations
 This section captures the list of software/platforms that SPIRE integrates with, either via built-in support or via discrete supporting components.
@@ -55,4 +56,3 @@ This section captures the list of software/platforms that SPIRE integrates with,
 This section captures community-supported SPIRE plugins.
 
 * TPM Node Attestor
-
