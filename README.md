@@ -18,6 +18,7 @@ This section captures projects that are capable of issuing SPIFFE identities to 
 * Dapr
 * Athenz
 * [Teleport](https://github.com/gravitational/teleport)
+* [trstctl](https://github.com/ctlplne/trstctl)
 
 ## SPIFFE-aware Software
 This section captures projects that are capable of using SVIDs to identify themselves and their peers (i.e. they support SPIFFE authentication). If a piece of software is listed in the `SPIFFE Issuers` section, then it is implied that it is SPIFFE-aware.
