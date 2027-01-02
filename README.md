@@ -29,6 +29,8 @@ This section captures projects that are capable of using SVIDs to identify thems
 * [Ghostunnel](https://github.com/ghostunnel/ghostunnel) - Light-weight server or client TLS proxy with support for basic access control.
 * Knox
 * Keywhiz
+* [mcp-spiffe-bridge](https://github.com/tanya-ok/mcp-spiffe-bridge) - TypeScript library that puts SPIFFE mTLS identity in front of Model Context Protocol (MCP) servers.
+* [mcp-svid-auth](https://github.com/tanya-ok/mcp-svid-auth) - Exchanges JWT-SVIDs for short-lived OAuth access tokens for MCP servers; a lab and reference implementation.
 
 ## SPIFFE Libraries
 
